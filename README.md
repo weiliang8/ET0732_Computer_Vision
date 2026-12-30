@@ -2,7 +2,7 @@
 
 We have built a convolutional neural network (CNN) that classifies an image as **cauliflower**, **onion** or **unknown**. It works on uploaded images through a web app, or live through a camera.
 
-Built for **ET0732: Machine Learning & Artificial Intelligence**, Singapore Polytechnic.
+Built for **ET0732: Machine Learning & Artificial Intelligence**, AY2022/2023 Semester 2, Singapore Polytechnic.
 
 ## Features
 
