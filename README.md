@@ -2,7 +2,7 @@
 
 We have built a convolutional neural network (CNN) that classifies an image as **cauliflower**, **onion** or **unknown**. It works on uploaded images through a web app, or live through a camera.
 
-Built for **ET0732: Machine Learning & Artificial Intelligence**, AY2022/2023 Semester 2, Singapore Polytechnic.
+Built for **ET0732: Machine Learning & Artificial Intelligence**, AY2022/2023 Semester 2, Singapore Polytechnic
 
 ## Features
 
@@ -117,14 +117,14 @@ To train your own instead:
 
 ### 3. Run the Web App
 
-1. In `website_detect.py`, change the path in `load_model(...)` to your model file.
+1. In `website_detect.py`, change the path in `load_model(...)` to your model file
 2. Start the app:
 
    ```
    streamlit run website_detect.py
    ```
 
-3. Upload one or more JPG or PNG images.
+3. Upload one or more JPG or PNG images
 
 ### 4. Run the Live Camera
 
