@@ -31,7 +31,7 @@ Built for **ET0732: Machine Learning & Artificial Intelligence**, AY2022/2023 Se
 
 Download: [dataset.zip](https://github.com/weiliang8/ET0732_Computer_Vision/releases/tag/model_and_dataset)
 
-The dataset has 10,406 images, split about 80/10/10. They come from our own camera and the internet, with different angles, backgrounds, lighting, types and cuts.
+The dataset has 10,406 images, split about 80/10/10. We took most of the pictures ourselves and some from internet, with different angles, backgrounds, lighting, types and cutting
 
 | Class | Train | Validation | Test |
 |---|---|---|---|
@@ -132,3 +132,10 @@ To train your own instead:
 2. Set the camera in `cv2.VideoCapture(1)`: `0` for a built-in webcam, `1` for an external camera, or a web address for a phone camera.
 3. Run `python detect.py`. Press `q` in the video window to quit.
 
+## Contribution
+
+This was a team project of 2. I worked together with my teammate on the dataset and the model:
+
+- Built the dataset by taking photos of cauliflowers, onions and other objects for the "unknown" class
+- Built and trained the CNN model to classify images into the three classes
+- Tuned dropout, learning rate and batch size using grid search and further manual testing
